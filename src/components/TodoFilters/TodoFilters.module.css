@@ -1,0 +1,61 @@
+.filtersContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  font-size: 0.9rem;
+  color: var(--filter-inactive-color);
+}
+
+.itemsLeft {
+  flex-shrink: 0;
+}
+
+.filterButtons {
+  display: flex;
+  gap: 1rem;
+}
+
+.filterButtons button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--filter-inactive-color);
+  font-weight: 700;
+  transition: color var(--transition-speed);
+}
+
+.filterButtons button:hover {
+  color: var(--text-color);
+}
+
+.filterButtons button.active {
+  color: var(--filter-active-color);
+}
+
+.clearButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--filter-inactive-color);
+  transition: color var(--transition-speed);
+}
+
+.clearButton:hover {
+  color: var(--text-color);
+}
+
+@media (max-width: 520px) {
+  .filtersContainer {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .filterButtons {
+    width: 100%;
+    justify-content: center;
+    padding: 1rem;
+    border-radius: 8px;
+    background-color: var(--button-hover-bg);
+  }
+}

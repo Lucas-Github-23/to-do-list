@@ -1,0 +1,9 @@
+.todoList {
+  list-style: none;
+}
+
+.emptyMessage {
+  padding: 2rem;
+  text-align: center;
+  color: var(--filter-inactive-color);
+}

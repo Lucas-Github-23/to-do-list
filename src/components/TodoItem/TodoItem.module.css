@@ -1,0 +1,52 @@
+.todoItem {
+  display: flex;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--button-hover-bg);
+  transition: border-color var(--transition-speed);
+  position: relative;
+}
+
+.todoItem:last-child {
+  border-bottom: none;
+}
+
+.checkButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.25rem;
+  color: var(--primary-color);
+  display: flex;
+  align-items: center;
+}
+
+.checkButton.completed {
+  color: var(--line-through-color);
+}
+
+.text {
+  flex-grow: 1;
+  margin: 0 1rem;
+  font-size: 1.1rem;
+  transition: color var(--transition-speed);
+}
+
+.textCompleted {
+  text-decoration: line-through;
+  color: var(--line-through-color);
+}
+
+.deleteButton {
+  background: none;
+  border: none;
+  color: #dc3545;
+  cursor: pointer;
+  font-size: 1rem;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.todoItem:hover .deleteButton {
+  opacity: 1;
+}

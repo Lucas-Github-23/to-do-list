@@ -1,13 +1,56 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+
+:root {
+  --primary-color: #007BFF;
+  --transition-speed: 0.3s;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  box-sizing: border-box;
+  transition: background-color var(--transition-speed) ease, color var(--transition-speed) ease;
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+  margin: 0;
+  padding: 0;
+}
+
+body[data-theme='light'] {
+  --background-color: #F8F9FA;
+  --text-color: #212529;
+  --header-text-color: #343A40; /* Cor escura para o cabeçalho no tema claro */
+  --card-background: #FFFFFF;
+  --card-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --input-background: #F1F3F5;
+  --button-hover-bg: #E9ECEF;
+  --filter-active-color: var(--primary-color);
+  --filter-inactive-color: #6C757D;
+  --line-through-color: #6C757D;
+  background-image: url('./assets/background-light.svg');
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+body[data-theme='dark'] {
+  --background-color: #121223;
+  --text-color: #E2E8F0;
+  --header-text-color: #FFFFFF; /* Cor clara para o cabeçalho no tema escuro */
+  --card-background: #1E1E32;
+  --card-shadow: 0 4px 6px rgba(0, 0, 0, 0.25);
+  --input-background: #2A2A46;
+  --button-hover-bg: #2A2A46;
+  --filter-active-color: var(--primary-color);
+  --filter-inactive-color: #A0AEC0;
+  --line-through-color: #718096;
+  background-image: url('./assets/background-dark.svg');
+  background-color: var(--background-color);
+  color: var(--text-color);
 }

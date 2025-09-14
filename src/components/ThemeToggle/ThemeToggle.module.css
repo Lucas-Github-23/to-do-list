@@ -1,0 +1,17 @@
+.toggleButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--header-text-color);
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: transform 0.3s ease, color var(--transition-speed) ease;
+}
+
+.toggleButton:hover {
+  transform: scale(1.2) rotate(15deg);
+}

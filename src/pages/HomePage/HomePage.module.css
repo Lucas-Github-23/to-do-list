@@ -1,0 +1,18 @@
+.container {
+  width: 100%;
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+.mainContent {
+  margin-top: 2rem;
+}
+
+.listContainer {
+  background-color: var(--card-background);
+  border-radius: 8px;
+  box-shadow: var(--card-shadow);
+  margin-top: 1.5rem;
+  overflow: hidden;
+  transition: background-color var(--transition-speed), box-shadow var(--transition-speed);
+}
